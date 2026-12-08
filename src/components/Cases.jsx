@@ -3,6 +3,16 @@ import MarqueeDivLeft from "./scrollineLeft";
 
 const CASES = [
   {
+    title: "Sprout: Identify & Grow",
+    subtitle: "An AI-powered plant care companion",
+    tag: "AI APP",
+    image: "/cases/sprout-preview.png",
+    imageFit: "contain",
+    technology: { name: "AI App", icon: "fullstack" },
+    features: ["Plant identification and AI health checks", "Care calendar and interactive virtual garden"],
+    href: "https://www.sproutapp.site/",
+  },
+  {
     number: "01",
     title: "HADDON Online Store",
     titleLines: ["HADDON", "Online Store"],
@@ -285,10 +295,10 @@ function CaseCard({ project }) {
                 </ul>
               </div>
 
-              <p className="case-responsibilities">
+              {project.roles?.length > 0 && <p className="case-responsibilities">
                 I am responsible for{" "}
                 <strong>{formatResponsibilities(project.roles)}</strong>
-              </p>
+              </p>}
             </div>
 
             <div className="case-cta" aria-hidden="true">
@@ -316,8 +326,8 @@ export default function Cases() {
         <h1 className="case-section-title font-sans">CASES</h1>
 
         <div className="stalkimgs case-list">
-          {CASES.map((project) => (
-            <CaseCard key={project.href} project={project} />
+          {CASES.map((project, index) => (
+            <CaseCard key={project.href} project={{ ...project, number: String(index + 1).padStart(2, "0") }} />
           ))}
         </div>
       </div>
