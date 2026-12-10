@@ -3,6 +3,28 @@ import MarqueeDivLeft from "./scrollineLeft";
 
 const CASES = [
   {
+    number: "08",
+    title: "Game Webpage Design",
+    subtitle: "Web experiences for different games",
+    tag: "UI / UX",
+    image: "/cases/game-webpage-design.jpg",
+    technology: { name: "Photoshop", icon: "photoshop" },
+    features: ["Multiple visual styles", "Dota 2, Saint Seiya, Crossout and more"],
+    roles: ["Design"],
+    href: "https://www.behance.net/zhengnora",
+  },
+  {
+    title: "LUMÉ Online Store",
+    titleLines: ["LUMÉ", "Online Store"],
+    subtitle: "A Shopify storefront for AirPods cases",
+    tag: "SHOPIFY",
+    image: "/cases/lume-online-store.png",
+    imageFit: "contain",
+    technology: { name: "Shopify", icon: "shopify" },
+    features: ["Responsive online store", "Product-focused shopping experience"],
+    href: "https://dbqifc-q3.myshopify.com/",
+  },
+  {
     title: "Sprout: Identify & Grow",
     subtitle: "An AI-powered plant care companion",
     tag: "AI APP",
@@ -94,17 +116,6 @@ const CASES = [
     features: ["Responsive website", "Accessible and disability-friendly"],
     roles: ["Design", "Front-end development"],
     href: "https://sharingcountry.vercel.app/",
-  },
-  {
-    number: "08",
-    title: "Game Webpage Design",
-    subtitle: "Web experiences for different games",
-    tag: "UI / UX",
-    image: "/cases/game-webpage-design.jpg",
-    technology: { name: "Photoshop", icon: "photoshop" },
-    features: ["Multiple visual styles", "Dota 2, Saint Seiya, Crossout and more"],
-    roles: ["Design"],
-    href: "https://www.behance.net/zhengnora",
   },
   {
     number: "09",
