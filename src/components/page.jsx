@@ -12,6 +12,7 @@ import LetterGlitch from './LetterGlitch';
 import StalkWorks from './StalkWorks.jsx';
 import { useGSAP } from '@gsap/react';
 import Cases from './Cases.jsx';
+import ProfileLogos from './ProfileLogos.jsx';
 
 gsap.registerPlugin(ScrollTrigger, ScrollSmoother, SplitText);
 
@@ -161,12 +162,12 @@ export default function Page() {
                 <h1 className="text-8xl font-sans text-[#b0e86f] md:text-6xl" >I AM NORA</h1>
                 <div className="profile-roles" aria-label="Professional roles">
                   <span>AI Engineer</span>
-                  <span>Designer</span>
-                  <span>Developer</span>
                   <span>Multimedia Specialist</span>
+                  <span>Marketing Assistant</span>
                 </div>
+                <ProfileLogos />
                 <p className="text-lg py-1 text-[#eff4ff]" >
-                  A design engineer with strong front-end development, UI/UX design, and AI-powered product experience.  <br /><br />Skilled in turning ideas and designs into responsive, production-ready code using modern web technologies.
+                  I have five years of experience at a publicly listed company, creating marketing assets including digital ads, posters, GIFs, websites and EDMs, while also gaining experience in digital marketing. I hold a Master of Interaction Design and Electronic Arts from the University of Sydney and am currently seeking a relevant role.
 </p>
               </div>
               
