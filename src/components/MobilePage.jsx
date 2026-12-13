@@ -121,9 +121,9 @@ export default function MobilePage(){
                         <h1 className="text-4xl font-sans text-[#b0e86f] Screen2title bold" >HELLO!</h1> 
                         <h1 className="text-6xl font-sans text-[#b0e86f]" >I AM NORA</h1>
                         <div className="profile-roles" aria-label="Professional roles">
-                          <span>AI Engineer</span>
                           <span>Multimedia Specialist</span>
                           <span>Marketing Assistant</span>
+                          <span>AI Engineer</span>
                         </div>
                     </div>
                     {/* 图片 */}

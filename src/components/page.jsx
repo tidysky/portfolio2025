@@ -161,9 +161,9 @@ export default function Page() {
                 <br />
                 <h1 className="text-8xl font-sans text-[#b0e86f] md:text-6xl" >I AM NORA</h1>
                 <div className="profile-roles" aria-label="Professional roles">
-                  <span>AI Engineer</span>
                   <span>Multimedia Specialist</span>
                   <span>Marketing Assistant</span>
+                  <span>AI Engineer</span>
                 </div>
                 <ProfileLogos />
                 <p className="text-lg py-1 text-[#eff4ff]" >
